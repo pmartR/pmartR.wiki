@@ -2,6 +2,8 @@ The pmartRqc package provides functionality for quality control (QC) processing 
 
 [[https://github.com/pmartR/pmartRqc/raw/master/vignettes/WorkflowFigure.png|alt=pmartRqc workflow|width=500px|align=center]]
 
+**Figure 1. Workflow capabilities available in pmartRqc.**
+
 Sample datasets are available in the pmartRdata package for each of the following data types: peptide level data, protein level data, lipidomic data, and metabolomic data. Under development are 3 additional packages that will contain functionality for processing MS omics data. These are pmartRstat for statistical analysis, pmartRpq for protein quantification of peptide level data, and pmartRviz for visualization of the data incorporating the statistical results.
 
 A vignette is available inside the pmartRqc package that demonstrates how to use the functions in the package for the quality control of proteomic data at the peptide level.
